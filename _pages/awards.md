@@ -6,6 +6,7 @@ author_profile: true
 
 <big>**Awards and Honors**</big>
 
+- HKUST(GZ) Outstanding Service for Undergraduate Admissions and Recruitment (2026)
 - ACM SIGBED China Rising Star Award (2026)
 - ICML Silver Reviewer Award (2026)
 - ACM IMWUT/UbiComp Distinguished Paper Award (2025)

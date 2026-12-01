@@ -41,6 +41,7 @@ I am also broadly interested in challenging problems with practical impact and a
 
 ## News
  
+- [01/12/2026] E-AdaPrune, FIO-Attn, SpecAct are accepted to AAAI 2027. Congratulations to Jialuo, Xinyao and Shaokun!
 - [29/10/2026] Siyuan received the 2026 IoT Student Achievement Award at HKUST(GZ). Congratulations!
 - [21/09/2026] Honored to receive the 2026 ACM SIGBED China Rising Star Award. 
 - [18/09/2026] FloWeaver is accepted to IMWUT/UbiComp 2026. Congratulations to Siyuan!
