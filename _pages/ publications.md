@@ -25,7 +25,7 @@ redirect_from:
 <big>**2027**</big>
 - **[AAAI'27]** <span class="inline-blue-box">CCF-A</span> <span class="inline-green-box">Core A\*</span>  _<u>Jialuo He</u>, **Huangxun Chen**_, "[Energy-Driven Adaptive Visual Token Pruning for Efficient Vision-Language Models]()".  (to appear)
 - **[AAAI'27]** <span class="inline-blue-box">CCF-A</span> <span class="inline-green-box">Core A\*</span>  _<u>Xinyao Zhang</u>, <u>Mansha Liao</u>, <u>Manqiu Liao</u>, **Huangxun Chen**_, "[FIO-Attn: Fused Integer-Only Attention for Mobile NPUs]()".  (to appear)
-- **[AAAI'27]** <span class="inline-blue-box">CCF-A</span> <span class="inline-green-box">Core A\*</span>  _<u>ShaoKun Liu</u>, <u>Yansong Sun</u>, Ruijie Li, Jiarui Tu, **Huangxun Chen**_, "[SpecAct: Speculative Tool Execution for Efficient Multimodal Agents]()".  (to appear)
+- **[AAAI'27]** <span class="inline-blue-box">CCF-A</span> <span class="inline-green-box">Core A\*</span>  _<u>Shaokun Liu</u>, <u>Yansong Sun</u>, Ruijie Li, Jiarui Tu, **Huangxun Chen**_, "[SpecAct: Speculative Tool Execution for Efficient Multimodal Agents]()".  (to appear)
 
 <big>**2026**</big>
 
