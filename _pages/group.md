@@ -35,6 +35,9 @@ author_profile: true
 - Shaokun Liu, 2025.9-2027.6 (B.S.@SCUT)
 - Haonan Jiang, 2025.9-2027.6 (B.S.@WUT)
 
+<big>**Undergraduate Student@HKUST(GZ)**</big>
+- Zhiheng Chen, Renyu Zhang
+
 [//]: # (<big>**Research Assistant/Intern**</big>)
 
 

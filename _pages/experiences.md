@@ -21,7 +21,7 @@ author_profile: true
 <big>**Teaching Experience**</big>
 
 - **Instructor** at _HKUST(GZ)_ (2023 - now)
-  - [IOTA 5202] Efficient Machine Learning for Resource Constrained Environments [Spring 2024/Fall 2024/Spring 2026/Spring 2027] [intro](https://mp.weixin.qq.com/s/LigUkImpwQLVHjOUkOysKg)
+  - [IOTA/AIAA 5202] Efficient Machine Learning for Resource Constrained Environments [Spring 2024/Fall 2024/Spring 2026/Spring 2027] [intro](https://mp.weixin.qq.com/s/LigUkImpwQLVHjOUkOysKg)
   - [IOTA 5503] Systems Security and Privacy: Theory and Applications [Spring 2024, co-instruction with Prof. TYSON, Gareth John]
   - [IOTA 6102] Internet of Things Seminar II [Spring 2025/Spring 2026]
   - [INFH 5000] Information Science and Technology: Essentials and Trends (IoT Module) [Fall 2023/Spring 2024/Fall 2024/Spring 2025/Summer 2025]
@@ -48,14 +48,14 @@ author_profile: true
   - ACM IMWUT (Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies) [[link]](https://dl.acm.org/journal/imwut/editorial-board)
 
 - **TPC Member**:
+  - ACM MobiSys (International Conference on Mobile Systems, Applications, and Services) [2025](https://sigmobile.org/mobisys/2025/technical_program_committee/)
+  - IEEE/ACM IWQoS (International Symposium on Quality of Service) [2027](https://iwqos2027.ieee-iwqos.org/committees)/[2026](https://iwqos2026.ieee-iwqos.org/committees)/[2025](https://iwqos2025.ieee-iwqos.org/)/[2024](https://iwqos2024.ieee-iwqos.org/)
+  - IEEE ICDCS (International Conference on Distributed Computing Systems) [2027]()/[2024](https://icdcs2024.icdcs.org/)
   - AAAI (The Annual AAAI Conference on Artificial Intelligence) [2027](https://aaai.org/conference/aaai/aaai-27/)/[2026](https://aaai.org/conference/aaai/aaai-26/2026-program-committee/)
   - AAAI (The Annual AAAI Conference on Artificial Intelligence) - AI Alignment Track [2026](https://aaai.org/conference/aaai/aaai-26/aia-call/)
-  - ACM MobiSys (International Conference on Mobile Systems, Applications, and Services) [2025](https://sigmobile.org/mobisys/2025/technical_program_committee/)
-  - IEEE/ACM IWQoS (International Symposium on Quality of Service) [2026](https://iwqos2026.ieee-iwqos.org/committees)/[2025](https://iwqos2025.ieee-iwqos.org/)/[2024](https://iwqos2024.ieee-iwqos.org/)
   - IEEE IJCAI (International Joint Conference on Artificial Intelligence) - AI and Social Good Track [2026](https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-ai4good/)/[2025](https://2025.ijcai.org/call-for-papers-and-projects-multi-year-track-on-ai-and-social-good-special-track/)/[2024](https://ijcai24.org/call-for-papers-and-projects-ai-and-social-good/)/[2023](https://ijcai-23.org/ai-for-social-good-pcs/)
   - IEEE IJCNN (International Joint Conference on Neural Networks) [2025](https://2025.ijcnn.org/)
   - IEEE MetaCom (International Conference on Metaverse Computing, Networking, and Applications) [2025](https://ieee-metacom.org/index.html)
-  - IEEE ICDCS (International Conference on Distributed Computing Systems) [2024](https://icdcs2024.icdcs.org/)
 
 - **Chair**:
   - Session Chair: ACM UbiComp/ISWC [2026](https://www.ubicomp.org/ubicomp-iswc-2026/accepted-papers/) 
